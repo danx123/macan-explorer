@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🐅 Macan Explorer
-### Enterprise Edition · v10.3.0
+### Enterprise Edition · v10.4.0
 
 **A fast, keyboard-first file manager built with PySide6 for developers, creators, and power users.**
 
@@ -9,7 +9,7 @@
 ![PySide6](https://img.shields.io/badge/PySide6-6.x-green?style=flat-square&logo=qt)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=flat-square)
 ![License](https://img.shields.io/badge/License-Proprietary-red?style=flat-square)
-![Version](https://img.shields.io/badge/Version-10.3.0-purple?style=flat-square)
+![Version](https://img.shields.io/badge/Version-10.4.0-purple?style=flat-square)
 ![Rust](https://img.shields.io/badge/native%20engine-Rust-orange?style=flat-square)
 ![Total Downloads](https://img.shields.io/github/downloads/danx123/macan-explorer/total?style=flat-square&color=E8FF00&label=downloads)
 
